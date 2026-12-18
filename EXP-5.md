@@ -63,8 +63,48 @@ The steps involved are:
 7.	Verify whether the filter satisfies the given constraints.
 
 # MATLAB CODE :
+~~~
+clear all; 
+clc; 
+ 
+AP=0.707;     % Gain at passband edge frequency 
+AS=0.08;     % Gain at stop band edge frequency 
+PEF_D=0.2*pi;     % Passband edge digital frequency 
+SEF_D=0.4*pi;     % Stop band edge digital frequency 
+T=1;      % Sampling time 
+alpha_P=-20*log10(AP)    % Passband attenuation in dB 
+alpha_S=-20*log10(AS)    % Stop band attenuation in dB 
+ 
+PEF_A=(2/T)*tan((PEF_D/2)) 
+SEF_A=(2/T)*tan((SEF_D/2))
+ 
+[N,CF]=buttord(PEF_A,SEF_A,alpha_P,alpha_S,'s')        % Order and cutoff frequency
 
+[Bn,An]=butter(N,,1,'s');    % Normalized Transfer Function 
+display('Normalized Transfer Function is,') 
+Hsn=tf(Bn,An) 
+
+[B,A]=butter(N,CF,'s');      % Unnormalized Transfer Function 
+display('Unnormalised Transfer Function is,') 
+Hs=tf(B,A) 
+
+[num,den]=bilinear(B,A,1/T);  % Digital Transfer Function  
+display('Digital Transfer Function is,') 
+Hz=tf(num,den,T) 
+
+w=0:pi/16:pi; 
+display('Frequency Response is,') 
+Hw=freqz(num,den,w)    % Frequency response
+display('Magnitude Response is,') 
+Hw_mag=abs(Hw)         % Magnitude response 
+plot(w/pi,Hw_mag,'k');grid;  
+ 
+title('Magnitude Response of Butterworth 3rd order Lowpass Filter','fontweight','b'); 
+xlabel('Normalised frequency, \omega/\pi','fontweight','b'); 
+ylabel('Magnitude','fontweight','b');
+~~~
 # OUTPUT GRAPH :
+<img width="714" height="504" alt="image" src="https://github.com/user-attachments/assets/c70ab9ba-8574-40bf-9424-f032566ff0e6" />
 
 # RESULT:
 A digital Butterworth low pass filter satisfying the given constraints was successfully designed using the bilinear transformation method and its frequency response was verified using MATLAB.
