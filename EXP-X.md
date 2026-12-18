@@ -31,8 +31,41 @@ brain injuries. MATLAB provides efficient tools for signal visualization and pro
 6.	Display the result
 
 # MAT LAB CODE :
+~~~
+% EEG Denoising using Bandpass Filter
 
+% Load EEG signal
+load('EEGdata.mat'); % x = EEG signal, fs = sampling freq
+
+x = EEG; % EEG signal
+fs = 256; % sampling frequency
+
+% Bandpass filter specs
+fL = 0.5; % low cutoff Hz
+fH = 40; % high cutoff Hz
+order = 100; % filter order
+
+% Design FIR bandpass filter
+b = fir1(order, [fL fH]/(fs/2), 'bandpass');
+
+% Filter signal (zero-phase)
+y = filtfilt(b,1,x);
+
+% Plot original and filtered signals
+t = (0:length(x)-1)/fs;
+figure; subplot(2,1,1);
+plot(t,x);
+title('Original EEG Signal');
+xlabel('Time (s)'); ylabel('Amplitude');
+
+subplot(2,1,2);
+plot(t,y);
+title('Filtered EEG Signal (0.5–40 Hz)');
+xlabel('Time (s)'); ylabel('Amplitude');
+
+~~~
 # OUTPUT GRAPH :
+<img width="687" height="563" alt="image" src="https://github.com/user-attachments/assets/b1718160-5fe1-48eb-92d4-3f166eb0cbab" />
 
 # RESULT :
 The EEG signal was successfully analyzed and its waveform was visualized using MATLAB
