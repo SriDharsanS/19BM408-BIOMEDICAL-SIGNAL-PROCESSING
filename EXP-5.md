@@ -103,8 +103,11 @@ title('Magnitude Response of Butterworth 3rd order Lowpass Filter','fontweight',
 xlabel('Normalised frequency, \omega/\pi','fontweight','b'); 
 ylabel('Magnitude','fontweight','b');
 ~~~
+<img width="1599" height="803" alt="WhatsApp Image 2026-12-18 at 9 34 56 PM" src="https://github.com/user-attachments/assets/b7ee2fc6-8338-4e4f-b6f1-7288899762e2" />
+<img width="974" height="1600" alt="WhatsApp Image 2026-12-18 at 9 34 57 PM" src="https://github.com/user-attachments/assets/cdcb83fc-0c3c-4ad8-acc0-b7776815c0a4" />
+
 # OUTPUT GRAPH :
-<img width="714" height="504" alt="image" src="https://github.com/user-attachments/assets/c70ab9ba-8574-40bf-9424-f032566ff0e6" />
+<img width="1256" height="1600" alt="WhatsApp Image 2026-12-18 at 9 34 57 PM (1)" src="https://github.com/user-attachments/assets/0ff81dbd-690e-4504-9355-0a299c713c8e" />
 
 # RESULT:
 A digital Butterworth low pass filter satisfying the given constraints was successfully designed using the bilinear transformation method and its frequency response was verified using MATLAB.
