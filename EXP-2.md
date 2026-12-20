@@ -1,7 +1,7 @@
 # COMPUTATION OF DISCRETE FOURIER TRANSFORM (DFT) OF A DISCRETE-TIME SIGNAL
 #  Aim :
 To compute and plot the Discrete Fourier Transform (DFT) of a given discrete-time signal using MATLAB.
-# Apparatus / Software Required:
+# Apparatus / Software Required: 
 •	Computer / Laptop
 
 •	MATLAB software
