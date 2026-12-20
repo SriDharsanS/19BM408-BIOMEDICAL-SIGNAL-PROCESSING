@@ -49,8 +49,15 @@ title('EEG Power Spectral Density (Welch Method)');
 grid on;
 
 ~~~
+
+<img width="1600" height="944" alt="WhatsApp Image 2026-12-18 at 9 46 01 PM" src="https://github.com/user-attachments/assets/155df54c-e7e1-40a0-b67b-8049432db7bb" />
+
+<img width="957" height="1398" alt="WhatsApp Image 2026-12-18 at 9 46 01 PM (1)" src="https://github.com/user-attachments/assets/2ffd7766-9d95-484a-bad1-14199e8971be" />
+
 # OUTPUT GRAPH :
-<img width="695" height="522" alt="image" src="https://github.com/user-attachments/assets/7cdccf14-2d54-4e30-b0c6-a9afeaa376ec" />
+
+<img width="1599" height="1594" alt="WhatsApp Image 2026-12-18 at 9 46 02 PM" src="https://github.com/user-attachments/assets/51f0c8ca-137f-43ed-b816-fc28f3793178" />
+
 
 # RESULT :
 The EEG signal spectrum was successfully obtained using FFT and frequency components were analyzed.
