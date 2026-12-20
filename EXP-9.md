@@ -90,8 +90,16 @@ ylabel('Phase (radians)');
 grid on;
 
 ~~~
+
+<img width="1600" height="1393" alt="WhatsApp Image 2026-12-18 at 9 40 23 PM" src="https://github.com/user-attachments/assets/77c21fda-5046-4b1e-a8d8-21f42798c07d" />
+
+<img width="939" height="1478" alt="WhatsApp Image 2026-12-18 at 9 40 23 PM (1)" src="https://github.com/user-attachments/assets/b0bca0eb-058e-40d4-8446-24b11a330b86" />
+
 # OUTPUT GRAPH :
-<img width="694" height="522" alt="image" src="https://github.com/user-attachments/assets/c6237d66-6ffc-4026-8f6a-233626d933f9" />
+
+<img width="1418" height="1600" alt="WhatsApp Image 2026-12-18 at 9 40 23 PM (2)" src="https://github.com/user-attachments/assets/dffc4408-4663-4b3b-9654-e99dc8c449f5" />
+
+<img width="1600" height="1595" alt="WhatsApp Image 2026-12-18 at 9 40 24 PM" src="https://github.com/user-attachments/assets/c6cb6425-6f1c-493d-8720-5c3174b30ea6" />
 
 # RESULT :
 The FIR filter was designed using Hanning window.
