@@ -67,8 +67,11 @@ stem(0:N-1, real(x_rec));
 title('Reconstructed Sequence from IDFT'); 
 xlabel('n'); ylabel('x[n]'); grid on; 
 ~~~
+<img width="974" height="1600" alt="WhatsApp Image 2026-12-18 at 9 29 14 PM" src="https://github.com/user-attachments/assets/d4e76c3d-a6fe-40e6-b7d9-aa0ad9b970ce" />
+
 # OUTPUT GRAPH :
-<img width="984" height="353" alt="image" src="https://github.com/user-attachments/assets/a1887968-d0c0-4d01-8021-775a7eec79ff" />
+<img width="1015" height="1600" alt="WhatsApp Image 2026-12-18 at 9 29 15 PM" src="https://github.com/user-attachments/assets/3be5190d-abca-43df-8ba7-c6a8efba9880" />
+<img width="1009" height="1600" alt="WhatsApp Image 2026-12-18 at 9 29 15 PM (1)" src="https://github.com/user-attachments/assets/d1bd34b8-3b9b-40df-916b-14772da479c7" />
 
 # Result :
 Thus, the Discrete Fourier Transform of the given discrete-time signal was successfully computed and plotted using MATLAB.
