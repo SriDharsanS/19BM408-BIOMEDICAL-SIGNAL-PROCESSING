@@ -64,8 +64,15 @@ title('Filtered EEG Signal (0.5–40 Hz)');
 xlabel('Time (s)'); ylabel('Amplitude');
 
 ~~~
+
+<img width="1600" height="1158" alt="WhatsApp Image 2026-12-18 at 9 41 57 PM" src="https://github.com/user-attachments/assets/01a9b1e1-80e8-4522-98be-bb736d948225" />
+
+<img width="953" height="1483" alt="WhatsApp Image 2026-12-18 at 9 41 57 PM (1)" src="https://github.com/user-attachments/assets/80203281-d905-454d-952f-42732d959d52" />
+
 # OUTPUT GRAPH :
-<img width="687" height="563" alt="image" src="https://github.com/user-attachments/assets/b1718160-5fe1-48eb-92d4-3f166eb0cbab" />
+
+<img width="1572" height="1600" alt="WhatsApp Image 2026-12-18 at 9 41 58 PM" src="https://github.com/user-attachments/assets/dbcced8e-9d8f-4b67-96ce-3b3a66094746" />
+
 
 # RESULT :
 The EEG signal was successfully analyzed and its waveform was visualized using MATLAB
