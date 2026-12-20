@@ -7,7 +7,7 @@ To design a digital Butterworth low pass filter using the bilinear transformatio
 
 ∣H(ω)∣≤0.08;0.4π≤ω≤π
 
-Assume sampling period T=1second.
+Assume sampling period T=1second. 
 
 # APPARATUS REQUIRED :
 MATLAB software
