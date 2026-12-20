@@ -102,8 +102,11 @@ title('Phase Spectrum');
 xlabel('Frequency Index k'); 
 ylabel('∠X(k)');
 ~~~
+<img width="778" height="1282" alt="WhatsApp Image 2026-12-18 at 9 33 10 PM" src="https://github.com/user-attachments/assets/2dec1141-0041-4742-aa6f-f93476ca0448" />
+
 # OUTPUT GRAPH :
-<img width="855" height="717" alt="image" src="https://github.com/user-attachments/assets/eb550317-0807-44f5-9aaa-1f386d9cea3b" />
+<img width="941" height="1319" alt="WhatsApp Image 2026-12-18 at 9 33 10 PM (1)" src="https://github.com/user-attachments/assets/0e8fd422-375f-4129-b89e-5ddbf3981acc" />
+<img width="1452" height="1600" alt="WhatsApp Image 2026-12-18 at 9 33 11 PM" src="https://github.com/user-attachments/assets/a2d035ac-da6a-462a-8721-74dea980160d" />
 
 # RESULT :
 Thus, the Fast Fourier Transform of the given discrete-time signal was successfully computed using the Radix-2 Decimation-in-Frequency (DIF) FFT algorithm in MATLAB.
