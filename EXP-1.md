@@ -94,8 +94,13 @@ title('Sinusoidal Signal');
 xlabel('n'); ylabel('sin(0.2πn)'); grid on; 
 
 ~~~
+<img width="751" height="1317" alt="WhatsApp Image 2026-12-18 at 9 27 44 PM" src="https://github.com/user-attachments/assets/982ecc26-add8-4fd8-bfd9-f7ca87ff3168" />
+<img width="920" height="1519" alt="WhatsApp Image 2026-12-18 at 9 27 44 PM (1)" src="https://github.com/user-attachments/assets/402b823e-12b2-42fa-b251-8665706161fc" />
+
 # OUTPUT GRAPH:
-<img width="948" height="327" alt="image" src="https://github.com/user-attachments/assets/f7fb707c-8c74-4499-958c-9fd140515fdb" />
+<img width="870" height="1326" alt="WhatsApp Image 2026-12-18 at 9 27 44 PM (2)" src="https://github.com/user-attachments/assets/d943f2b5-bc19-4e5e-8898-620218eaaa64" />
+<img width="785" height="1319" alt="WhatsApp Image 2026-12-18 at 9 27 45 PM" src="https://github.com/user-attachments/assets/1a03922b-c2c4-4411-8bd9-8a272efcbdf3" />
+
 
 # Result :
 Thus, standard discrete-time signals were successfully generated and plotted using MATLAB.
