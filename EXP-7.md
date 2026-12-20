@@ -74,8 +74,14 @@ Title(‘Magnitude response’, ‘font weight’ , ‘b’); xlabel(‘Normalis
 ylabel (‘Magnitude’, ‘font weight’, ‘b’);
 
 ~~~
+
+<img width="1600" height="1364" alt="WhatsApp Image 2026-12-18 at 9 37 27 PM" src="https://github.com/user-attachments/assets/478e3f00-4f26-4f8a-a73c-be24ffdb21e3" />
+
+<img width="1010" height="1600" alt="WhatsApp Image 2026-12-18 at 9 37 27 PM (1)" src="https://github.com/user-attachments/assets/db8ab0bd-ee60-4078-9ca3-a92a1cd5d1b8" />
+
 # OUTPUT GRAPH :
-<img width="469" height="484" alt="image" src="https://github.com/user-attachments/assets/f28f46bc-dfc7-4f59-9375-5890451e415c" />
+
+<img width="1240" height="1600" alt="WhatsApp Image 2026-12-18 at 9 37 28 PM" src="https://github.com/user-attachments/assets/48f3f36a-33ab-4cbd-a692-2b54e95486c7" />
 
 # RESULT :
 The FIR filter was designed using Rectangular window.
