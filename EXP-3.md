@@ -113,8 +113,12 @@ title('Phase Spectrum');
 grid on;
 
 ~~~
+<img width="791" height="1302" alt="WhatsApp Image 2026-12-18 at 9 31 45 PM" src="https://github.com/user-attachments/assets/e8b5c3d3-b56e-4343-a739-7b730a1e1eb2" />
+<img width="1020" height="1600" alt="WhatsApp Image 2026-12-18 at 9 31 45 PM (1)" src="https://github.com/user-attachments/assets/1b5257a9-629c-4ddd-b313-b1bbdc8929db" />
+
 # OUTPUT GRAPH :
-<img width="843" height="694" alt="image" src="https://github.com/user-attachments/assets/c91b7e91-0c7d-4eab-acf6-0762ebe1c27a" />
+<img width="1448" height="1600" alt="WhatsApp Image 2026-12-18 at 9 31 46 PM" src="https://github.com/user-attachments/assets/1fb72f89-618f-44a5-812a-54cbe4b4fa72" />
+<img width="1003" height="1382" alt="WhatsApp Image 2026-12-18 at 9 31 46 PM (1)" src="https://github.com/user-attachments/assets/29d63673-cca6-448f-9ae5-eaf8be6d9a6e" />
 
 # RESULT:
 Thus, the Fast Fourier Transform of the given discrete-time signal was successfully computed using the Radix-2 Decimation-in-Time (DIT) FFT algorithm in MATLAB.
