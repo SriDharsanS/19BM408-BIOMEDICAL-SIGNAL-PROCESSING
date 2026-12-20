@@ -107,8 +107,14 @@ title('Magnitude Response of Chebyshev 3rd order Lowpass Filter','fontweight','b
 xlabel('Normalised frequency, \omega/\pi','fontweight','b'); 
 ylabel('Magnitude','fontweight','b');
 ~~~
+
+<img width="1600" height="1085" alt="WhatsApp Image 2026-12-18 at 9 36 08 PM" src="https://github.com/user-attachments/assets/ef5000a8-4534-4437-b683-862585f398db" />
+
+<img width="919" height="1439" alt="WhatsApp Image 2026-12-18 at 9 36 09 PM" src="https://github.com/user-attachments/assets/5ec2455e-bcdb-434d-99aa-ef5211523274" />
+
 # OUTPUT GRAPH :
-<img width="920" height="708" alt="image" src="https://github.com/user-attachments/assets/a672945c-3f89-45e3-a15b-92c51e516e1e" />
+<img width="1292" height="1600" alt="WhatsApp Image 2026-12-18 at 9 36 09 PM (1)" src="https://github.com/user-attachments/assets/cece61af-cfc7-4646-9342-7d4fd9c3beb8" />
+
 
 # RESULT:
 A digital Chebyshev low pass filter satisfying the given specifications was successfully designed using the bilinear transformation method and its frequency response was verified using MATLAB.
