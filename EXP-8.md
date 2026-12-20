@@ -83,8 +83,16 @@ title('Phase Response');
 xlabel('\omega/\pi'); ylabel('Phase (radians)'); grid on;
 
 ~~~
+
+<img width="1285" height="1600" alt="WhatsApp Image 2026-12-18 at 9 38 46 PM" src="https://github.com/user-attachments/assets/fdffad6d-c2dc-47e7-892a-94bc33f74f76" />
+
+<img width="1008" height="1600" alt="WhatsApp Image 2026-12-18 at 9 38 46 PM (1)" src="https://github.com/user-attachments/assets/07c57118-324a-4b6c-9055-9a8559a93220" />
+
 # OUTPUT GRAPH :
-<img width="710" height="515" alt="image" src="https://github.com/user-attachments/assets/f8027756-2ba7-49a4-984f-94e0f29ecdb0" />
+
+<img width="1323" height="1600" alt="WhatsApp Image 2026-12-18 at 9 38 47 PM" src="https://github.com/user-attachments/assets/447e5324-e151-461b-8922-7ef92f2e3b7b" />
+
+<img width="1600" height="1458" alt="WhatsApp Image 2026-12-18 at 9 38 47 PM (1)" src="https://github.com/user-attachments/assets/96c0b22f-be9e-4c6e-966b-4c9b764382d0" />
 
 # RESULT :
 The FIR filter was designed using Hamming window .
