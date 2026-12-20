@@ -69,8 +69,14 @@ ylabel('Amplitude (mV)'); legend('Filtered ECG','R-peaks');
 disp(['Average Heart Rate = ', num2str(Avg_HR, '%.2f'), ' bpm']);
 
 ~~~
+
+<img width="957" height="1319" alt="WhatsApp Image 2026-12-18 at 9 47 24 PM" src="https://github.com/user-attachments/assets/9ba3760d-2f26-4e40-88f8-f8b5ffcdc69f" />
+
+<img width="863" height="1324" alt="WhatsApp Image 2026-12-18 at 9 47 25 PM" src="https://github.com/user-attachments/assets/393e0677-3490-411f-8867-0b46cd4d3feb" />
+
 # OUTPUT GRAPH :
-<img width="747" height="506" alt="image" src="https://github.com/user-attachments/assets/035b34e3-8a10-4b99-88bd-d1dc3281f70b" />
+
+<img width="1389" height="1600" alt="WhatsApp Image 2026-12-18 at 9 47 25 PM (1)" src="https://github.com/user-attachments/assets/9b1c620a-0292-400a-975d-c03273adb1fe" />
 
 # RESULT :
 The ECG signal was analyzed and QRS complexes were successfully detected using MATLAB.
