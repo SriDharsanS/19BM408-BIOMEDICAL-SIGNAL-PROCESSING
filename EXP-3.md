@@ -119,6 +119,7 @@ grid on;
 # OUTPUT GRAPH :
 <img width="1448" height="1600" alt="WhatsApp Image 2026-12-18 at 9 31 46 PM" src="https://github.com/user-attachments/assets/1fb72f89-618f-44a5-812a-54cbe4b4fa72" />
 <img width="1003" height="1382" alt="WhatsApp Image 2026-12-18 at 9 31 46 PM (1)" src="https://github.com/user-attachments/assets/29d63673-cca6-448f-9ae5-eaf8be6d9a6e" />
+<img width="1200" height="1375" alt="WhatsApp Image 2026-12-18 at 9 31 46 PM (2)" src="https://github.com/user-attachments/assets/2cf804d9-6d73-4d56-9264-80516702f905" />
 
 # RESULT:
 Thus, the Fast Fourier Transform of the given discrete-time signal was successfully computed using the Radix-2 Decimation-in-Time (DIT) FFT algorithm in MATLAB.
